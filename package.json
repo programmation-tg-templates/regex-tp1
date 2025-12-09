@@ -1,5 +1,5 @@
 {
-  "name": "base",
+  "name": "regex-tp1",
   "version": "1.0.0",
   "main": "dist/index.js",
   "scripts": {
@@ -9,8 +9,8 @@
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "ts-jest": "^29.4.4",
-    "typescript": "^5.9.2"
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
   },
   "private": true
 }
